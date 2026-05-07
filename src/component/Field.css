@@ -1,0 +1,55 @@
+.field-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #fdfdfd;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.field-container h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.name-input {
+    width: 85%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.name-input:focus {
+    border-color: #007bff;
+}
+
+.btn-submit, .btn-print {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.3s;
+    margin: 5px;
+}
+
+.btn-submit { background: #28a745; color: white; }
+.btn-submit:hover { background: #218838; transform: scale(1.05); }
+
+.btn-print { background: #007bff; color: white; }
+.btn-print:hover { background: #0069d9; transform: scale(1.05); }
+
+.result-area {
+    margin-top: 25px;
+    color: #555;
+}
